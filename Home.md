@@ -2,7 +2,7 @@ This is the wiki for my Arduino game controller / console
 
 I have 2 Arduinos in this project and a python script.
 
-The first Arduino acts as a hand held controller. It has a joystick and 3 push buttons here is a schematic as well as the decorate controller:
+The first Arduino acts as a hand held controller. It has a joystick and 3 push buttons here is a schematic as well as the decorated controller:
 
 <p align="center">
   <img width="600"  src= https://github.com/RobLytton/ECE484_Spring23_Controller/assets/92745408/cd3be1f6-f215-4376-9d0e-64e33a1f44f4>
